@@ -2,8 +2,8 @@ Watchman Monitoring has great integration with BlueSky that allows it to display
 
 This is very handy:
 
-![Watchman Dashboard links](https://raw.githubusercontent.com/precursorca/bluesky_module/main/BlueSky_Watchman_Integration.png)
+![Watchman Dashboard links](https://github.com/precursorca/BlueSky/tree/master/images/BlueSky_Watchman_Integration.png)
 
 The integration is easily turned on by going to `https://YOURSUBDOMAIN.monitoringclient.com/integrations`
 
-![Watchman Integration Button](https://raw.githubusercontent.com/precursorca/bluesky_module/main/BlueSky_Watchman_ON_Switch.png)
+![Watchman Integration Button](https://github.com/precursorca/BlueSky/tree/master/images/BlueSky_Watchman_ON_Switch.png)
