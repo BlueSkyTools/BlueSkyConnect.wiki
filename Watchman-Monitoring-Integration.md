@@ -6,4 +6,4 @@ This is very handy:
 
 The integration is easily turned on by going to `https://YOURSUBDOMAIN.monitoringclient.com/integrations`
 
-![Watchman Integration Button](raw.githubusercontent.com/precursorca/BlueSky/master/images/BlueSky_Watchman_ON_Switch.png)
+![Watchman Integration Button](https://raw.githubusercontent.com/precursorca/BlueSky/master/images/BlueSky_Watchman_ON_Switch.png)
