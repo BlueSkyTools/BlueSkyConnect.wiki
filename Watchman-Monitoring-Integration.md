@@ -2,4 +2,4 @@ Watchman Monitoring has great integration with BlueSky that allows it to display
 
 This is very handy.
 
-The integration is easily turned on by going to https://<yoursubdomain>.monitoringclient.com/integrations
+The integration is easily turned on by going to `https://YOURSUBDOMAIN.monitoringclient.com/integrations`
