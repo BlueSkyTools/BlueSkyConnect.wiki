@@ -4,7 +4,6 @@
 * [[Getting Started]]
 * [[Usage Tips]]
 * [[Temporary Connections]]
-* [[Migration Assistant and Bluesky user]]
 
 ### Admin
 
@@ -30,6 +29,7 @@
 
 * [[Troubleshooting]]
 * [[Docker Troubleshooting]]
+* [[Migration Assistant and Bluesky user]]
 
 ### Deployment
 
