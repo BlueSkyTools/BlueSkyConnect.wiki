@@ -1,7 +1,7 @@
 ### Introduction
 
 * [Home]
-* [Getting Started]
+* [[Getting Started]]
 * [Usage Tips]
 * [Temporary Connections]
 * [Migration Assistant and Bluesky user]
