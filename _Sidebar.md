@@ -9,11 +9,11 @@
 ### Admin
 
 * [[Admin Apps Configuration]]
-* [[Admin Connect]]
 * [[Admin Setup]]
+* [[Admin Connect]]
 * [[Web Admin]]
 * [[Watchman Monitoring Integration]]
-* [[Notification and Alerts]]
+* [[Notifications and Alerts]]
 
 ### Client
 
