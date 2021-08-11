@@ -1,6 +1,6 @@
 ### Introduction
 
-* [Home]
+* [[Home]]
 * [[Getting Started]]
 * [[Usage Tips]]
 * [[Temporary Connections]]
