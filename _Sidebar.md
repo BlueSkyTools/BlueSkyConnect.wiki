@@ -10,7 +10,7 @@
 * [[Admin Apps Configuration]]
 * [[Admin Setup]]
 * [[Admin Connect]]
-* [[Add Nav Button to Github Repo]]
+* [[Add Nav Button to this Github Repo]]
 * [[Web Admin]]
 * [[Watchman Monitoring Integration]]
 * [[Notifications and Alerts]]
