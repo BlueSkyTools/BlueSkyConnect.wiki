@@ -1,6 +1,6 @@
 T make it convenient to check the Wiki and such you can add a navigation button to the Admin page of your BlueSky (as per the illustration below).
 
-<img src="https://raw.githubusercontent.com/precursorca/BlueSky/master/images/GitHub_Repo_button.png" width=50% height=50%>
+<img src="https://raw.githubusercontent.com/precursorca/BlueSky/master/images/GitHub_Repo_button.png" width=75% height=75%>
 
 1) ssh into your Docker Droplet
 
