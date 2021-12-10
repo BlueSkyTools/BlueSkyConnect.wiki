@@ -1,4 +1,4 @@
-T make it convenient to check the Wiki and such you can add a navigation button to the Admin page of your BlueSky (as per the illustration below).
+To make it convenient to check this Wiki and such you can add a navigation button in the Admin page of your BlueSky instance to take you back to this canonical repo (as per the illustration below).
 
 <img src="https://raw.githubusercontent.com/precursorca/BlueSky/master/images/GitHub_Repo_button.png" width=75% height=75%>
 
