@@ -8,8 +8,8 @@ Our BlueSky servers were run on [Ubuntu 16.04 server on DigitalOcean](https://ww
 To install BlueSky server on a running Ubuntu instance, do this:
 - install git and ssh (if you haven't already `sudo apt-get -y install git ssh`
 - change to the /usr/local/bin directory `cd /usr/local/bin`
-- clone the repo `sudo git clone https://github.com/logicnow/BlueSky`
-- run BlueSky server-config `sudo /usr/local/bin/BlueSky/Server/server-config.sh`
+- clone the repo `sudo git clone https://github.com/BlueSkyTools/BlueSkyConnect.git`
+- run BlueSky server-config `sudo /usr/local/bin/BlueSkyConnect/Server/server-config.sh`
 
 That will take care of *most* of the rest.
 
