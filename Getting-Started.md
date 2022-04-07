@@ -17,10 +17,10 @@ You still need to generate a CSR and/or install a verifiable SSL certificate in 
 
 [DigitalOcean also has a great write up on getting started with Apache and Let’s Encrypt.](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-14-04) 
 
-Also, you may want to configure `/usr/local/bin/BlueSky/Server/emailHelper.sh` with your preferred SMTP setup so that the server can email you [notifications, alerts](Notifications-and-Alerts), and Fail2ban alerts.
+Also, you may want to configure `/usr/local/bin/BlueSkyConnect/Server/emailHelper.sh` with your preferred SMTP setup so that the server can email you [notifications, alerts](Notifications-and-Alerts), and Fail2ban alerts.
 
 Lastly, you should setup your ability to shell into the server with PKI and/or otherwise make sure you can drive the server.  Then edit `/etc/ssh/sshd_config` and change `#PasswordAuthentication yes` to `PasswordAuthentication no` (Note the lack of # on the revised line. You want to uncomment it.)
 
 ## Updates
 
-To ensure the server is up to date with the latest code, run `sudo /usr/local/bin/BlueSky/Server/update-from-git.sh` with some frequency.  Consider making it a cron job.
+To ensure the server is up to date with the latest code, run `sudo /usr/local/bin/BlueSkyConnect/Server/update-from-git.sh` with some frequency.  Consider making it a cron job.
