@@ -19,6 +19,7 @@
 
 * [[Client Install]]
 * [[Client Operation]]
+* [[Client Removal]]
 
 ### Security
 
