@@ -4,3 +4,4 @@ To remove:
 2. After checking the box (or boxes) the More button will
 3. From the More button select Mark for Removal
 
+![Mark for Removal](/images/Bluesky_Mark_for_Removal.png)
