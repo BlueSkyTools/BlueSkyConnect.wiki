@@ -1,5 +1,3 @@
-BlueSky Client requires Mac OS X 10.6 or higher.  For best security, use 10.11 or higher.
-
 To remove:
 
 1. Select a computer in the list by putting a check in the box on the left.
