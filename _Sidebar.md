@@ -31,6 +31,7 @@
 
 * [[Troubleshooting]]
 * [[Docker Troubleshooting]]
+* [[Clear Apache Logs]]
 * [[Migration Assistant and Bluesky user]]
 * [[UNKNOWN port 65535]]
 
