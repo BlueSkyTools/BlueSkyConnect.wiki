@@ -1,3 +1,15 @@
+## DOCKER LOGS
+
+Checking the logs may reveal the issue:
+
+`docker logs bluesky`
+
+You may also start and stop the Docker instance:
+
+`docker stop bluesky`
+
+`docker start bluesky`
+
 ## ERROR: no tunnel established
 
 There are various reasons why the SSH tunnel will not be established, but assuming the basics have been walked thorough (firewall port, keys etc etc) here are some things to check:
