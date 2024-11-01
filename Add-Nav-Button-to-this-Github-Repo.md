@@ -4,9 +4,15 @@ To make it convenient to check this Wiki and such you can add a navigation butto
 
 1) ssh into your Docker Droplet
 
-2) `nano /usr/local/bin/BlueSky/Server/html/hooks/agent-links.php`
+2) Install nano into docker bluesky
 
-3) copy the following into the end of that file:
+`docker exec -it bluesky bash`
+`apt update`
+`apt install nano`
+
+3) `nano /usr/local/bin/BlueSky/Server/html/hooks/agent-links.php`
+
+4) copy the following into the end of that file:
 
 `<ul class="nav navbar-nav">`
 
@@ -17,4 +23,4 @@ To make it convenient to check this Wiki and such you can add a navigation butto
 
 `</ul>`
 
-4) Write Out - Control O to save the file.
+5) Write Out - Control O to save the file.
