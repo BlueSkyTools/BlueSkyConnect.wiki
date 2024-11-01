@@ -7,7 +7,9 @@ To make it convenient to check this Wiki and such you can add a navigation butto
 2) Install nano into docker bluesky
 
 `docker exec -it bluesky bash`
+
 `apt update`
+
 `apt install nano`
 
 3) `nano /usr/local/bin/BlueSky/Server/html/hooks/agent-links.php`
