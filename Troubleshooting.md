@@ -35,6 +35,10 @@ If you can verify either of these then look at this line in the error:
 
 That means to resolve this, on your own computer you can edit `/Users/serveradmin/.ssh/known_hosts` and delete the fifth line. 
 
+One command that would do this is:
+
+`perl -i -ne "print unless 5 .. 5" /Users/serveradmin/.ssh/known_hosts`
+
 This validation can be disabled entirely if it is a regular problem for you. But it should be uncommon.
 
 ## Having trouble with VNC, but connected fine with SSH?
