@@ -12,7 +12,7 @@ To make it convenient to check this Wiki and such you can add a navigation butto
 
 `apt install nano`
 
-3) `nano /usr/local/bin/BlueSky/Server/html/hooks/agent-links.php`
+3) `nano /usr/local/bin/BlueSkyConnect/Server/html/hooks/agent-links.php`
 
 4) copy the following into the end of that file:
 
