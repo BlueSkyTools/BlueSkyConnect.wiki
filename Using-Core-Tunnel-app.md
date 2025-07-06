@@ -1,3 +1,5 @@
+# You can use Core Tunnel app to connect to other devices/services within your Mac client's network.
+
 Often when you manage your clients' infrastructure you also want to access other devices within the clients' networks which are not connected to BlueSkyConnect. 
 
 Fo this task you can use the macOS App "Core Tunnel" by Coding (https://codinn.com/tunnel/) 
