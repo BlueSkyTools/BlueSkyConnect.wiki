@@ -2,7 +2,7 @@ Often when you manage your clients' infrastructure you also want to access other
 
 Fo this task you can use the macOS App "Core Tunnel" by Coding (https://codinn.com/tunnel/) 
 
-There you can add a Tunnel Setting for each client network and within this Setting you can specify the different IP Addresses and ports für the services you want to access through the SSH-Tunnel of BlueSkyConnect. 
+There you can add a Tunnel Setting for each client network and within this Setting you can specify the different IP Addresses and ports for the services you want to access through the SSH-Tunnel of BlueSkyConnect. 
 
 It's possible to do this in Terminal also, but Core Tunnel offers a GUI and is much easier to handle. 
 To Connect to the network, you need a jump host which is a Mac which is connected to BlueSkyConnect. Ideally you also use a key-based SSH Connection to login to the client as it is most seamless. 
