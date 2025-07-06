@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Getting Started]]
 * [[Usage Tips]]
+* [[Using Core Tunnel app]]
 * [[Temporary Connections]]
 
 ### Admin
