@@ -2,7 +2,7 @@
 
 Often when you manage your clients' infrastructure you also want to access other devices within the clients' networks which are not connected to BlueSkyConnect. 
 
-Fo this task you can use the macOS App "Core Tunnel" by Coding (https://codinn.com/tunnel/) 
+Fo this task you can use the macOS App "Core Tunnel" by Codinn (https://codinn.com/tunnel/) 
 
 There you can add a Tunnel Setting for each client network and within this Setting you can specify the different IP Addresses and ports for the services you want to access through the SSH-Tunnel of BlueSkyConnect. 
 
