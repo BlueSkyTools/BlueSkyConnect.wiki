@@ -1,10 +1,10 @@
+## you may want to upgrade this to the Dev-2.x branch - currently at 2.5.0 it has certain improvements over the release version 2.3.2.
+
 The main instructions for setting up a Docker image are here:
 
 [docker/README.md] (https://github.com/BlueSkyTools/BlueSkyConnect/blob/master/docker/README.md)
 
-But you may want to upgrade this to the Dev-2.x branch - currently at 2.5.0 it has certain improvements over the release version 2.3.2.
-
-Its not difficult but there are certain discrepancies. Here is the formula I used:
+Updating the release Docker to the Dev version is not difficult but there are certain discrepancies in the setup:
 
 ### 1) Update the image by pulling the Dev branch version:
 
