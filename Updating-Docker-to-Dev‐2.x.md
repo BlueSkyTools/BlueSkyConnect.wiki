@@ -1,4 +1,4 @@
-## you may want to upgrade this to the Dev-2.x branch - currently at 2.5.0 it has certain improvements over the release version 2.3.2.
+## You may want to upgrade this to the Dev-2.x branch - currently at 2.5.0 it has certain improvements over the release version 2.3.2.
 
 The main instructions for setting up a Docker image are here:
 
