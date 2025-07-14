@@ -6,7 +6,7 @@ The main instructions for setting up a Docker image are here:
 
 Updating the release Docker to the Dev version is not difficult but there are certain discrepancies in the setup:
 
-### 1) Update the image by pulling the Dev branch version:
+### 1) Update the image by pulling the dev branch version:
 
 ```
 docker pull sphen/bluesky:dev2xx
