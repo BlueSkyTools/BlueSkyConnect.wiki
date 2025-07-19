@@ -6,5 +6,5 @@ Then do the same on the new computer (after it has been auto enrolled into MDM a
 
 Act like both computers are in front of you when they’re really a thousand miles away.
 
-![Migration] <img width="1210" height="904" alt="Migration_Transfer" src="https://github.com/user-attachments/assets/47188550-7e71-481e-a174-556237aa6f44" />
+![Migration] <img width="605" height="457" alt="Migration_Transfer" src="https://github.com/user-attachments/assets/47188550-7e71-481e-a174-556237aa6f44" />
 
