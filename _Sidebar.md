@@ -4,8 +4,11 @@
 * [[Getting Started]]
 * [[Updating Docker to Dev‐2.x]]
 * [[Usage Tips]]
-* [[Using Core Tunnel app]]
 * [[Temporary Connections]]
+
+### Advanced Techniques
+* [[Using Core Tunnel app]]
+* [[Migrate Macs over internet]]
 
 ### Admin
 
