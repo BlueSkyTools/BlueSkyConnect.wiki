@@ -9,6 +9,7 @@
 ### Advanced Techniques
 * [[Using Core Tunnel app]]
 * [[Migrate Macs over internet]]
+* [[Extended Security by limiting ScreenSharing connections to localhost only]]
 
 ### Admin
 
