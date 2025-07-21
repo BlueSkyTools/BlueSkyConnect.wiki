@@ -16,6 +16,6 @@ for example:
 %h %p' -f -i .ssh/id_rsa.pub -p 22111 admin@localhost`
 
 After this command you need to enter the password for the remote user to store the key. 
-I connecting successfully, you can disable password authentication with this command: 
+After connecting successfully, you can disable password authentication with this command: 
 
 `echo -e "\nPasswordAuthentication no\nChallengeResponseAuthentication no\nUsePAM no" | sudo tee -a /etc/ssh/sshd_config`
