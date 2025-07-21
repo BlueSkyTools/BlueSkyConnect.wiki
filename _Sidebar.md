@@ -11,6 +11,7 @@
 * [[Migrate Macs over internet]]
 * [[Extended Security by limiting ScreenSharing connections to localhost only]]
 * [[Extended Security by disabling password authentication]]
+* [[Is a machine being used right now?]]
 
 ### Admin
 
