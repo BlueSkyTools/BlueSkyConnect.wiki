@@ -1,4 +1,4 @@
-# Managing and installing macOS Softwareupdates has been a constant hassle with almost all of the available tools out there, especially if you need to make sure that no Upgrade to a newer OS will be installed. Also installing Softwareupdates for Clients manually has been difficult. 
+### Managing and installing macOS Softwareupdates has been a constant hassle with almost all of the available tools out there, especially if you need to make sure that no Upgrade to a newer OS will be installed. Also installing Softwareupdates for Clients manually has been difficult. 
 Letting users install Softwareupdates bares the risk of un unwanted Upgrade, especially after the maximum of 90 days that you can defer an Update via the MDM/mobileconfig profile. 
 
 After struggling with different approaches, I found a reliable way to do this via the Softwareupdate command. 
@@ -34,3 +34,5 @@ use --caching-server if you have a Mac configured as a content caching server in
 3. If the User has Applications running that stop the necessary reboot for the softwareupdate, du a reboot before `sudo reboot` or logout the user (praxis in this case) by running: `sudo launchctl bootout user/$(id -u praxis)`
 
 4. If a softwareupdate is not found, try rebooting 
+
+5. Try using iTerm2 (https://iterm2.com) and i2cssh (https://github.com/wouterdebie/i2cssh) for simultaneous installing softwareupdates in split panes on multiple Macs at the same time with input broadacast ;)
