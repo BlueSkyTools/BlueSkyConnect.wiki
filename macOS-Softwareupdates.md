@@ -28,8 +28,8 @@ After Updating Safari this way, the installation of the macOS Update is much smo
 for example upgrading to macOS 14 Sonoma with the user admin and the password admin: 
 `curl -s https://raw.githubusercontent.com/grahampugh/erase-install/release/erase-install.sh | sudo zsh /dev/stdin --reinstall --very-insecure-mode --credentials YWRtaW46YWRtaW4= --os 14`  
 
-use --min-drive-space 35 to make sure that there's enough disk space available before downloading
-use --caching-server if you have a Mac configured as a content caching server in the network. 
+    use --min-drive-space 35 to make sure that there's enough disk space available before downloading
+    use --caching-server if you have a Mac configured as a content caching server in the network. 
 
 3. If the User has Applications running that stop the necessary reboot for the softwareupdate, du a reboot before `sudo reboot` or logout the user (praxis in this case) by running: `sudo launchctl bootout user/$(id -u praxis)`
 
