@@ -14,7 +14,7 @@ Here's my approach:
 4. Install macOS Softwareupdates vie the command: `sudo softwareupdate -I -a -R`
 
 This will install all available Apple Softwareupdates including Safari, XProtect etc.
-The Main advantage with this method is that even after the 90 days of the deferral profile, only Updates and no Upgrades are being installed!
+**The Main advantage with this method is that even after the 90 days of the deferral profile, only Updates and no Upgrades are being installed!**
 
 I have been installing all my clients with this method since Ventura and didn't have any single accidental Upgrade. 
 
