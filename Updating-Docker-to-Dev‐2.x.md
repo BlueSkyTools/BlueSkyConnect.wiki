@@ -25,6 +25,7 @@ docker run -d --name bluesky \
   --link bluesky_db:db \
   -e SERVERFQDN=bluesky.example.com \
   -e WEBADMINPASS=examplePASSWORD \
+  -e MYSQLROOTPASS=examplePASSWORD \
   -v /var/docker/bluesky/certs:/certs \
   -v /var/docker/bluesky/admin.ssh:/home/admin/.ssh \
   -v /var/docker/bluesky/bluesky.ssh:/home/bluesky/.ssh \
