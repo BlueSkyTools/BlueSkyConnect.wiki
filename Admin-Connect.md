@@ -4,6 +4,8 @@ If you click the links in the web admin, BlueSky Connect is opened but potential
 
 ![](https://docs.mac-msp.com/wp-content/uploads/2014/06/web-list2.png)
 
+Note: A newer Connect app built in Swift by Brian Best (and his friend Claude) entitled "BlueConnect" is now available in the Mac Admins Slack BlueSky Channel.
+
 ## Connecting Manually
 
 You also have the option of opening BlueSky Admin Connect manually and entering the relevant info.  It will ask first for the BlueSky ID of the computer to which you want to connect.
