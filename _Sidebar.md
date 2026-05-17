@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Getting Started]]
-* [[Updating Docker to Dev‐2.x]]
+* [[Updating Docker to Latest Image]]
 * [[Usage Tips]]
 * [[Temporary Connections]]
 
