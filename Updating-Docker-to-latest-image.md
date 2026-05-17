@@ -34,7 +34,7 @@ docker run -d --name bluesky \
   --cap-add=NET_ADMIN \
   -p 3122:3122 \
   --restart always \
-  sphen/bluesky:dev2xx
+  ghcr.io/blueskytools/blueskyconnect
 ```
 
 ### 4) Now don't forget to redo Caddy:
