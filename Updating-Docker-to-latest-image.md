@@ -1,4 +1,4 @@
-## You may want to upgrade this to the Dev-2.x branch - currently at 2.5.0 it has certain improvements over the release version 2.3.2.
+## Sphen13 has moved the Docker image to ghcr.io/blueskytools/blueskyconnect (as of May, 2026)
 
 The main instructions for setting up a Docker image are here:
 
@@ -9,8 +9,10 @@ Updating the release Docker to the Dev version is not difficult but there are ce
 ### 1) Update the image by pulling the dev branch version:
 
 ```
-docker pull sphen/bluesky:dev2xx
+docker pull ghcr.io/blueskytools/blueskyconnect:latest
 ```
+
+Update any docker-compose.yml, docker run invocations, or deploy scripts that reference the sphen/bluesky image to reference ghcr.io/blueskytools/blueskyconnect. Existing containers built from the old sphen/bluesky Docker Hub image will keep running on whatever code they were built with but will not receive the security fixes in the newer ghcr.io image.
 
 ### 2) Remove Bluesky
 
