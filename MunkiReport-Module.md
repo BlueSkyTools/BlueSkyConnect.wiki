@@ -6,6 +6,6 @@ https://github.com/precursorca/bluesky_module
 
 ![BlueSky Module Report](https://raw.githubusercontent.com/precursorca/bluesky_module/main/BlueSky_module.png)
 
-![BlueSky Module Report](https://raw.githubusercontent.com/precursorca/bluesky_module/main/Bluesky_tab.png)
+<img src="https://raw.githubusercontent.com/precursorca/bluesky_module/refs/heads/main/Bluesky_tab.png" width="424" height="268">
 
 ![BlueSky Module Report](https://raw.githubusercontent.com/precursorca/bluesky_module/main/Bluesky_listing.png)
